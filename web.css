@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #f5efe6; 
+    color: #4e4e4e;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 10%;
+    background: #f5efe6;
+}
+
+.logo {
+    color:#6b5b4b(35, 32%, 41%);
+}
+
+.menu a {
+    margin-left: 20px;
+    text-decoration: none;
+    color:#6b5b4b;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #a1866f;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 10%;
+}
+
+.hero-text {
+    max-width: 500px;
+}
+
+.small {
+    color: #a1866f;
+}
+
+.hero-text h1 {
+    font-size: 42px;
+    margin: 10px 0;
+    color: #5c4b3b;
+}
+
+.desc {
+    margin-bottom: 20px;
+    color: #7a6a5a;
+}
+
+.btn {
+    background: #d6c3a3;
+    color: #4e4e4e;
+    padding: 10px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #c4ae8a;
+}
+
+.hero-img {
+    position: relative;
+}
+
+.circle {
+    display: none;
+}
+
+
+.hero-img img {
+    width: 280px;
+    border-radius: 20px;
+    object-fit: cover;
+
+    mix-blend-mode: multiply;
+    opacity: 0.95;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+section {
+    padding: 60px 10%;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #6b5b4b;
+}
+
+.center {
+    text-align: center;
+}
+
+.project-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.project {
+    background: #fffaf3;
+    padding: 15px;
+    border-radius: 12px;
+    width: 250px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.project img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card {
+    background: #fffaf3;
+    padding: 20px;
+    border-radius: 12px;
+    display: inline-block;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #e6dccf;
+    color: #6b5b4b;
+}
+
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .project-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
